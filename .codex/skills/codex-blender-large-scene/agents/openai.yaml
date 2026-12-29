@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 控制 Blender 做大场景（Windows · 自有云函数版）"
+  short_description: "Windows 上用自有 CloudBase 云函数拆件生图、Blender 搭景打光并合成带产品图与配乐的多光标动画"
+  default_prompt: "请用 $codex-blender-large-scene 在 Windows 上用我的腾讯云函数 charRefGen 按这张设定图逐件拆图、核对后建模并在 Blender 搭景打光，交付工程、成图和带产品图与配乐的多光标演绎动画；不要使用内置生图。"

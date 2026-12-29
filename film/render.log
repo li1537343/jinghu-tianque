@@ -1,0 +1,290 @@
+00:00.672  blend            | Read blend: "E:\hy3d\镜湖天阙\JadeGate_Film.blend"
+SKIP 1 1
+SKIP 2 3
+SKIP 3 5
+SKIP 4 7
+SKIP 5 9
+00:19.391  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0006.png'
+RENDER 6 src_frame 11 sec 14.74 elapsed 14.7
+00:30.484  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0007.png'
+RENDER 7 src_frame 13 sec 11.08 elapsed 25.8
+00:41.156  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0008.png'
+RENDER 8 src_frame 15 sec 10.67 elapsed 36.5
+00:53.000  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0009.png'
+RENDER 9 src_frame 17 sec 11.85 elapsed 48.3
+01:03.703  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0010.png'
+RENDER 10 src_frame 19 sec 10.7 elapsed 59.0
+01:14.516  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0011.png'
+RENDER 11 src_frame 21 sec 10.82 elapsed 69.9
+01:25.141  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0012.png'
+RENDER 12 src_frame 23 sec 10.61 elapsed 80.5
+01:35.625  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0013.png'
+RENDER 13 src_frame 25 sec 10.49 elapsed 91.0
+01:46.219  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0014.png'
+RENDER 14 src_frame 27 sec 10.58 elapsed 101.6
+01:56.844  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0015.png'
+RENDER 15 src_frame 29 sec 10.63 elapsed 112.2
+02:07.438  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0016.png'
+RENDER 16 src_frame 31 sec 10.6 elapsed 122.8
+02:17.953  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0017.png'
+RENDER 17 src_frame 33 sec 10.51 elapsed 133.3
+02:28.531  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0018.png'
+RENDER 18 src_frame 35 sec 10.57 elapsed 143.9
+02:39.125  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0019.png'
+RENDER 19 src_frame 37 sec 10.6 elapsed 154.5
+02:49.625  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0020.png'
+RENDER 20 src_frame 39 sec 10.49 elapsed 165.0
+03:00.375  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0021.png'
+RENDER 21 src_frame 41 sec 10.75 elapsed 175.7
+03:12.000  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0022.png'
+RENDER 22 src_frame 43 sec 11.63 elapsed 187.3
+03:23.469  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0023.png'
+RENDER 23 src_frame 45 sec 11.46 elapsed 198.8
+03:34.016  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0024.png'
+RENDER 24 src_frame 47 sec 10.55 elapsed 209.4
+03:44.625  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0025.png'
+RENDER 25 src_frame 49 sec 10.6 elapsed 220.0
+03:55.563  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0026.png'
+RENDER 26 src_frame 51 sec 10.94 elapsed 230.9
+04:07.313  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0027.png'
+RENDER 27 src_frame 53 sec 11.74 elapsed 242.6
+04:18.875  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0028.png'
+RENDER 28 src_frame 55 sec 11.57 elapsed 254.2
+04:31.063  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0029.png'
+RENDER 29 src_frame 57 sec 12.19 elapsed 266.4
+04:44.328  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0030.png'
+RENDER 30 src_frame 59 sec 13.25 elapsed 279.7
+04:56.125  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0031.png'
+RENDER 31 src_frame 61 sec 11.8 elapsed 291.5
+05:07.219  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0032.png'
+RENDER 32 src_frame 63 sec 11.09 elapsed 302.6
+05:18.922  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0033.png'
+RENDER 33 src_frame 65 sec 11.7 elapsed 314.3
+05:35.672  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0034.png'
+RENDER 34 src_frame 67 sec 16.75 elapsed 331.0
+05:47.016  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0035.png'
+RENDER 35 src_frame 69 sec 11.34 elapsed 342.4
+05:59.219  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0036.png'
+RENDER 36 src_frame 71 sec 12.2 elapsed 354.6
+06:10.125  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0037.png'
+RENDER 37 src_frame 73 sec 10.91 elapsed 365.5
+06:21.391  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0038.png'
+RENDER 38 src_frame 75 sec 11.26 elapsed 376.7
+06:33.844  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0039.png'
+RENDER 39 src_frame 77 sec 12.44 elapsed 389.2
+06:45.109  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0040.png'
+RENDER 40 src_frame 79 sec 11.28 elapsed 400.5
+06:57.500  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0041.png'
+RENDER 41 src_frame 81 sec 12.39 elapsed 412.8
+07:09.094  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0042.png'
+RENDER 42 src_frame 83 sec 11.59 elapsed 424.4
+07:22.328  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0043.png'
+RENDER 43 src_frame 85 sec 13.23 elapsed 437.7
+07:33.609  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0044.png'
+RENDER 44 src_frame 87 sec 11.29 elapsed 449.0
+07:45.141  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0045.png'
+RENDER 45 src_frame 89 sec 11.53 elapsed 460.5
+07:55.344  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0046.png'
+RENDER 46 src_frame 91 sec 10.2 elapsed 470.7
+08:07.609  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0047.png'
+RENDER 47 src_frame 93 sec 12.26 elapsed 482.9
+08:18.984  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0048.png'
+RENDER 48 src_frame 95 sec 11.37 elapsed 494.3
+08:29.891  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0049.png'
+RENDER 49 src_frame 97 sec 10.9 elapsed 505.2
+08:40.563  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0050.png'
+RENDER 50 src_frame 99 sec 10.68 elapsed 515.9
+08:52.234  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0051.png'
+RENDER 51 src_frame 101 sec 11.67 elapsed 527.6
+09:04.969  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0052.png'
+RENDER 52 src_frame 103 sec 12.74 elapsed 540.3
+09:18.031  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0053.png'
+RENDER 53 src_frame 105 sec 13.06 elapsed 553.4
+09:31.453  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0054.png'
+RENDER 54 src_frame 107 sec 13.42 elapsed 566.8
+09:43.656  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0055.png'
+RENDER 55 src_frame 109 sec 12.2 elapsed 579.0
+10:01.328  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0056.png'
+RENDER 56 src_frame 111 sec 17.68 elapsed 596.7
+10:13.625  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0057.png'
+RENDER 57 src_frame 113 sec 12.3 elapsed 609.0
+10:24.844  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0058.png'
+RENDER 58 src_frame 115 sec 11.22 elapsed 620.2
+10:36.781  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0059.png'
+RENDER 59 src_frame 117 sec 11.94 elapsed 632.1
+10:49.000  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0060.png'
+RENDER 60 src_frame 119 sec 12.21 elapsed 644.3
+11:01.906  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0061.png'
+RENDER 61 src_frame 121 sec 12.91 elapsed 657.2
+11:15.063  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0062.png'
+RENDER 62 src_frame 123 sec 13.16 elapsed 670.4
+11:27.531  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0063.png'
+RENDER 63 src_frame 125 sec 12.46 elapsed 682.9
+11:39.438  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0064.png'
+RENDER 64 src_frame 127 sec 11.91 elapsed 694.8
+11:51.594  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0065.png'
+RENDER 65 src_frame 129 sec 12.16 elapsed 706.9
+12:06.359  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0066.png'
+RENDER 66 src_frame 131 sec 14.76 elapsed 721.7
+12:18.078  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0067.png'
+RENDER 67 src_frame 133 sec 11.72 elapsed 733.4
+12:29.500  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0068.png'
+RENDER 68 src_frame 135 sec 11.43 elapsed 744.8
+12:40.781  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0069.png'
+RENDER 69 src_frame 137 sec 11.27 elapsed 756.1
+12:52.094  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0070.png'
+RENDER 70 src_frame 139 sec 11.32 elapsed 767.4
+13:04.578  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0071.png'
+RENDER 71 src_frame 141 sec 12.48 elapsed 779.9
+13:15.844  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0072.png'
+RENDER 72 src_frame 143 sec 11.25 elapsed 791.2
+13:26.719  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0073.png'
+RENDER 73 src_frame 145 sec 10.89 elapsed 802.1
+13:37.469  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0074.png'
+RENDER 74 src_frame 147 sec 10.74 elapsed 812.8
+13:48.281  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0075.png'
+RENDER 75 src_frame 149 sec 10.82 elapsed 823.6
+14:00.172  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0076.png'
+RENDER 76 src_frame 151 sec 11.89 elapsed 835.5
+14:12.094  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0077.png'
+RENDER 77 src_frame 153 sec 11.92 elapsed 847.4
+14:25.484  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0078.png'
+RENDER 78 src_frame 155 sec 13.38 elapsed 860.8
+14:37.219  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0079.png'
+RENDER 79 src_frame 157 sec 11.73 elapsed 872.6
+14:48.484  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0080.png'
+RENDER 80 src_frame 159 sec 11.28 elapsed 883.8
+14:59.594  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0081.png'
+RENDER 81 src_frame 161 sec 11.11 elapsed 894.9
+15:13.438  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0082.png'
+RENDER 82 src_frame 163 sec 13.85 elapsed 908.8
+15:26.453  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0083.png'
+RENDER 83 src_frame 165 sec 13.01 elapsed 921.8
+15:38.297  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0084.png'
+RENDER 84 src_frame 167 sec 11.85 elapsed 933.6
+15:49.844  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0085.png'
+RENDER 85 src_frame 169 sec 11.54 elapsed 945.2
+16:01.031  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0086.png'
+RENDER 86 src_frame 171 sec 11.19 elapsed 956.4
+16:12.266  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0087.png'
+RENDER 87 src_frame 173 sec 11.23 elapsed 967.6
+16:23.516  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0088.png'
+RENDER 88 src_frame 175 sec 11.25 elapsed 978.9
+16:34.797  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0089.png'
+RENDER 89 src_frame 177 sec 11.28 elapsed 990.1
+16:46.516  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0090.png'
+RENDER 90 src_frame 179 sec 11.72 elapsed 1001.9
+16:57.953  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0091.png'
+RENDER 91 src_frame 181 sec 11.43 elapsed 1013.3
+17:09.438  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0092.png'
+RENDER 92 src_frame 183 sec 11.49 elapsed 1024.8
+17:20.906  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0093.png'
+RENDER 93 src_frame 185 sec 11.47 elapsed 1036.2
+17:34.813  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0094.png'
+RENDER 94 src_frame 187 sec 13.91 elapsed 1050.2
+17:46.031  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0095.png'
+RENDER 95 src_frame 189 sec 11.22 elapsed 1061.4
+18:05.109  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0096.png'
+RENDER 96 src_frame 191 sec 19.07 elapsed 1080.4
+18:16.109  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0097.png'
+RENDER 97 src_frame 193 sec 11.01 elapsed 1091.4
+18:27.203  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0098.png'
+RENDER 98 src_frame 195 sec 11.09 elapsed 1102.5
+18:38.297  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0099.png'
+RENDER 99 src_frame 197 sec 11.1 elapsed 1113.6
+18:49.609  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0100.png'
+RENDER 100 src_frame 199 sec 11.32 elapsed 1125.0
+19:00.656  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0101.png'
+RENDER 101 src_frame 201 sec 11.04 elapsed 1136.0
+19:11.563  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0102.png'
+RENDER 102 src_frame 203 sec 10.91 elapsed 1146.9
+19:22.969  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0103.png'
+RENDER 103 src_frame 205 sec 11.41 elapsed 1158.3
+19:35.219  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0104.png'
+RENDER 104 src_frame 207 sec 12.25 elapsed 1170.6
+19:47.703  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0105.png'
+RENDER 105 src_frame 209 sec 12.48 elapsed 1183.0
+19:59.266  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0106.png'
+RENDER 106 src_frame 211 sec 11.56 elapsed 1194.6
+20:11.656  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0107.png'
+RENDER 107 src_frame 213 sec 12.39 elapsed 1207.0
+20:24.641  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0108.png'
+RENDER 108 src_frame 215 sec 12.98 elapsed 1220.0
+20:36.625  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0109.png'
+RENDER 109 src_frame 217 sec 11.98 elapsed 1232.0
+20:48.656  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0110.png'
+RENDER 110 src_frame 219 sec 12.03 elapsed 1244.0
+21:00.750  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0111.png'
+RENDER 111 src_frame 221 sec 12.09 elapsed 1256.1
+21:13.891  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0112.png'
+RENDER 112 src_frame 223 sec 13.15 elapsed 1269.2
+21:25.031  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0113.png'
+RENDER 113 src_frame 225 sec 11.14 elapsed 1280.4
+21:35.875  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0114.png'
+RENDER 114 src_frame 227 sec 10.84 elapsed 1291.2
+21:48.422  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0115.png'
+RENDER 115 src_frame 229 sec 12.55 elapsed 1303.8
+22:00.844  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0116.png'
+RENDER 116 src_frame 231 sec 12.42 elapsed 1316.2
+22:13.109  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0117.png'
+RENDER 117 src_frame 233 sec 12.26 elapsed 1328.4
+22:24.563  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0118.png'
+RENDER 118 src_frame 235 sec 11.46 elapsed 1339.9
+22:37.672  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0119.png'
+RENDER 119 src_frame 237 sec 13.1 elapsed 1353.0
+22:48.297  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0120.png'
+RENDER 120 src_frame 239 sec 10.63 elapsed 1363.6
+23:00.203  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0121.png'
+RENDER 121 src_frame 241 sec 11.91 elapsed 1375.5
+23:11.563  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0122.png'
+RENDER 122 src_frame 243 sec 11.35 elapsed 1386.9
+23:22.469  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0123.png'
+RENDER 123 src_frame 245 sec 10.9 elapsed 1397.8
+23:33.891  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0124.png'
+RENDER 124 src_frame 247 sec 11.43 elapsed 1409.2
+23:45.188  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0125.png'
+RENDER 125 src_frame 249 sec 11.29 elapsed 1420.5
+23:56.531  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0126.png'
+RENDER 126 src_frame 251 sec 11.34 elapsed 1431.9
+24:08.016  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0127.png'
+RENDER 127 src_frame 253 sec 11.5 elapsed 1443.4
+24:20.656  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0128.png'
+RENDER 128 src_frame 255 sec 12.64 elapsed 1456.0
+24:33.156  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0129.png'
+RENDER 129 src_frame 257 sec 12.5 elapsed 1468.5
+24:45.406  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0130.png'
+RENDER 130 src_frame 259 sec 12.25 elapsed 1480.8
+24:57.531  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0131.png'
+RENDER 131 src_frame 261 sec 12.12 elapsed 1492.9
+25:09.781  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0132.png'
+RENDER 132 src_frame 263 sec 12.24 elapsed 1505.1
+25:22.391  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0133.png'
+RENDER 133 src_frame 265 sec 12.61 elapsed 1517.7
+25:34.125  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0134.png'
+RENDER 134 src_frame 267 sec 11.74 elapsed 1529.5
+25:45.453  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0135.png'
+RENDER 135 src_frame 269 sec 11.32 elapsed 1540.8
+25:57.313  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0136.png'
+RENDER 136 src_frame 271 sec 11.86 elapsed 1552.6
+26:08.172  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0137.png'
+RENDER 137 src_frame 273 sec 10.86 elapsed 1563.5
+26:19.219  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0138.png'
+RENDER 138 src_frame 275 sec 11.05 elapsed 1574.6
+26:30.516  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0139.png'
+RENDER 139 src_frame 277 sec 11.29 elapsed 1585.9
+26:42.953  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0140.png'
+RENDER 140 src_frame 279 sec 12.44 elapsed 1598.3
+26:54.891  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0141.png'
+RENDER 141 src_frame 281 sec 11.94 elapsed 1610.2
+27:06.766  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0142.png'
+RENDER 142 src_frame 283 sec 11.87 elapsed 1622.1
+27:18.813  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0143.png'
+RENDER 143 src_frame 285 sec 12.05 elapsed 1634.2
+27:30.703  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0144.png'
+RENDER 144 src_frame 287 sec 11.88 elapsed 1646.0
+27:42.563  render           | Saved: 'E:\ty\工作\大场景验证\镜湖天阙\frames\f_0145.png'
+RENDER 145 src_frame 288 sec 11.87 elapsed 1657.9
+DONE_FRAMES 145 TOTAL_SEC 1657.9
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

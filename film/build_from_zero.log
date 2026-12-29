@@ -1,0 +1,39 @@
+00:00.906  blend            | Read blend: "E:\hy3d\镜湖天阙\JadeGate_Film.blend"
+E:\hy3d\镜湖天阙\film\build_from_zero.py:64: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  clay.use_nodes = True
+00:49.547  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b00.png'
+BUILT b00 sec 7.76
+00:57.016  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b01.png'
+BUILT b01 sec 7.47
+01:05.297  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b02.png'
+BUILT b02 sec 8.27
+01:18.750  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b03.png'
+BUILT b03 sec 13.46
+01:35.063  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b04.png'
+BUILT b04 sec 16.45
+01:50.500  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b05.png'
+BUILT b05 sec 15.37
+02:12.781  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b06.png'
+BUILT b06 sec 22.31
+02:36.375  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b07.png'
+BUILT b07 sec 23.5
+02:55.797  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b08.png'
+BUILT b08 sec 19.33
+03:16.125  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b09.png'
+BUILT b09 sec 21.03
+03:37.422  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\b10.png'
+BUILT b10 sec 20.41
+04:00.047  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\m00_clay_full.png'
+BUILT m00_clay_full sec 22.7
+04:15.110  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\m01_stone.png'
+BUILT m01_stone sec 14.95
+04:26.438  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\m02_arch.png'
+BUILT m02_arch sec 11.33
+04:38.703  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\m03_pbr_all.png'
+BUILT m03_pbr_all sec 12.26
+04:50.688  render           | Saved: 'E:\hy3d\镜湖天阙\film\build_shots\l00_light_final.png'
+BUILT l00_light_final sec 11.98
+BUILD_DONE 16 frames
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

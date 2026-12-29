@@ -1,0 +1,24 @@
+{
+  "project": "鱼灯古楼",
+  "episode": "02",
+  "title": ["Codex 控制", "Blender", "做大场景渲染"],
+  "subtitle": "楼阁搭建    /    朱鲤灯阵    /    湿木与天光",
+  "brand": true,
+  "music": "mix.wav",
+  "early": "early.png",
+  "hero": "hero.png",
+  "product": "product.png",
+  "productName": "朱鲤灯",
+  "productLabel": "单件渲染",
+  "shots": [
+    {"name":"搭起楼阁","note":"先用石阶定尺度，再把六座楼的高低错开。","seconds":4.6,"frames":"shots/01/*.png","tracks":[
+      {"tag":"立柱","points":[[0.12,0.31,0.79],[0.39,0.32,0.73,"pull"],[1.28,0.32,0.32,"snap"],[1.74,0.26,0.32]]},
+      {"tag":"檐口","points":[[0.92,0.59,0.55],[1.34,0.46,0.48,"tap"],[2.01,0.54,0.35,"pull"],[2.82,0.67,0.38,"snap"],[3.31,0.71,0.33]]}]},
+    {"name":"装回飞檐","note":"套入斗栱和瓦当，两侧木架留出视线通道。","seconds":5,"frames":"shots/02/*.png"},
+    {"name":"朱鲤入场","note":"看转动时的鱼腹厚度，再对照尾鳍和鳞片。","seconds":4,"frames":"shots/03/*.png","product":true},
+    {"name":"木头做旧","note":"磨亮凸棱，凹陷处留下污渍。","seconds":4,"frames":"wood_after.png","from":"wood_before.png"},
+    {"name":"排成灯阵","note":"让近处的鱼遮住一角，远处的灯沿弧线散开。","seconds":4,"frames":"shots/05/*.png"},
+    {"name":"点亮鱼腹","note":"先看冷天光，再让橙色的光从灯纸下透出来。","seconds":5,"frames":"light_warm.png","from":"light_cold.png"},
+    {"name":"对焦出图","note":"对焦朱鲤，虚化前景，保留楼阁轮廓。","seconds":5,"frames":"hero.png","from":"clay.png"}
+  ]
+}
