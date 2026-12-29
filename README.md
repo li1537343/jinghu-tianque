@@ -48,5 +48,5 @@ python film/film_fullframe.py deliverables/镜湖天阙_成片_云海仙雾版.m
 
 - `JadeGate_Film.blend` / `JadeGate.blend`（各约 355MB，Blender 5.3 / Cycles GPU / 1792×768 / 288 帧 @24fps，内置 15 张 4096 PBR 贴图）
 - 5 个混元 3D 原厂 GLB（59–72MB 各）
-- `film/frames/`（145 张真实 3D 动画帧）、`film/shots_v2/`（分镜帧）、`film/shots/`、`film/proof_*/`、`film/check/`（中间预览与核对帧）
+- `film/frames/`（145 张真实 3D 动画帧）、`film/shots_v2/`（分镜帧）、`film/shots/`、`film/proof_*` 系列目录、`film/check/`（中间预览与核对帧）
 - 用户本地音乐源文件 `D:/系类/*.m4a`（版权曲目不入库，仅保留工程生成的卡点音轨）
